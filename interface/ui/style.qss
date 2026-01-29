@@ -1,0 +1,29 @@
+QWidget {
+    background-color: #2E3440;
+    color: #D8DEE9;
+    font-size: 14px;
+    font-family: "Arial";
+}
+
+QLabel {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+QPushButton {
+    background-color: #5E81AC;
+    color: white;
+    padding: 10px;
+    border-radius: 5px;
+    font-size: 16px;
+    border: 2px solid #4C566A;
+}
+
+QPushButton:hover {
+    background-color: #81A1C1;
+    border: 2px solid #88C0D0;
+}
+
+QPushButton:pressed {
+    background-color: #3B4252;
+}

@@ -1,0 +1,1 @@
+playsound("D:\project\project2\real-time-violence-detection\alert.mp3")
